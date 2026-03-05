@@ -1,0 +1,14 @@
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\SistemaProductos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\SistemaProductos.AssemblyInfoInputs.cache
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\SistemaProductos.AssemblyInfo.cs
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\SistemaProductos.csproj.CoreCompileInputs.cache
+C:\Users\yunio\SistemaProductos\bin\Debug\net10.0\SistemaProductos.exe
+C:\Users\yunio\SistemaProductos\bin\Debug\net10.0\SistemaProductos.deps.json
+C:\Users\yunio\SistemaProductos\bin\Debug\net10.0\SistemaProductos.runtimeconfig.json
+C:\Users\yunio\SistemaProductos\bin\Debug\net10.0\SistemaProductos.dll
+C:\Users\yunio\SistemaProductos\bin\Debug\net10.0\SistemaProductos.pdb
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\SistemaProductos.dll
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\refint\SistemaProductos.dll
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\SistemaProductos.pdb
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\SistemaProductos.genruntimeconfig.cache
+C:\Users\yunio\SistemaProductos\obj\Debug\net10.0\ref\SistemaProductos.dll
