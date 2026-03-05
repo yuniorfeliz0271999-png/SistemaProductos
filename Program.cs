@@ -1,7 +1,9 @@
-﻿using System;
+﻿// Sistema de gestion de productos
+using System;
 
 class Program
 {
+
     static void Main(string[] args)
     {
         Almacen almacen = new Almacen();
